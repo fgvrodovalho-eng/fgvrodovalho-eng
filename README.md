@@ -20,6 +20,9 @@ I use this portfolio to explore that question and to share tools from my electri
 
 ## More engineering projects
 
+- [BIM Conduit Takeoff](https://github.com/fgvrodovalho-eng/bim-conduit-takeoff) totals modeled conduit lengths by level, type and diameter from an itemized schedule.
+- [BIM Clash Round Tracker](https://github.com/fgvrodovalho-eng/bim-revision-diff/tree/main/clash-round-tracker) prepares a coordination meeting report showing new, recurring and absent issues across two exports.
+
 - [BIM Revision Diff](https://github.com/fgvrodovalho-eng/bim-revision-diff) compares two schedule exports by stable element ID. Try the synthetic conduit revision to see added, removed and resized elements in a JSON report.
 - [Fourier Signal Lab](https://github.com/fgvrodovalho-eng/fourier-signal-lab) reconstructs periodic signals from selected harmonics. Explore the square-wave example and compare its spectrum and RMS error with a sine or triangle wave.
 
