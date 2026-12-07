@@ -18,6 +18,11 @@ I use this portfolio to explore that question and to share tools from my electri
 | [BIM Quality Checker](https://github.com/fgvrodovalho-eng/bim-quality-checker) | Turn a model export into a JSON report of missing parameters, repeated identifiers and conflicting asset tags. |
 | [Animatronic Butterfly](https://github.com/fgvrodovalho-eng/animatronic-butterfly) | Inspect servo firmware, bench wiring and a parametric wing linkage for a wearable prototype in design. |
 
+## More engineering projects
+
+- [BIM Revision Diff](https://github.com/fgvrodovalho-eng/bim-revision-diff) compares two schedule exports by stable element ID. Try the synthetic conduit revision to see added, removed and resized elements in a JSON report.
+- [Fourier Signal Lab](https://github.com/fgvrodovalho-eng/fourier-signal-lab) reconstructs periodic signals from selected harmonics. Explore the square-wave example and compare its spectrum and RMS error with a sine or triangle wave.
+
 ## Currently learning
 
 Python back-end development, Revit API workflows and open-source collaboration with Git. I also use Python to check circuit calculations and CAD to explore small mechanisms.
