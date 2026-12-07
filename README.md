@@ -1,16 +1,23 @@
 # Felipe Gabriel Vieira Rodovalho
 
-Estudo Engenharia Elétrica no Instituto Federal de Goiás, em Goiânia, e trabalho com modelagem elétrica no Revit. Uma das tarefas que me levou a programar foi aplicar os mesmos filtros em dezenas de pranchas. Hoje exploro como Python e pyRevit podem reduzir esse trabalho repetitivo e facilitar a revisão dos desenhos antes da entrega.
+**Electrical Engineering · BIM automation · Software development**  
+Federal Institute of Goiás (IFG) · Brazil
 
-## Projetos
+I work with electrical models in Revit. Applying the same view filters across dozens of drawings got me interested in a practical question: which parts of drawing production can be automated, and which decisions should stay with the designer?
 
-| Projeto | O que você pode experimentar |
+I use this portfolio to explore that question and to share tools from my electrical engineering studies and 3D printing work.
+
+## Selected projects
+
+| Project | What you can explore |
 | --- | --- |
-| [Auditoria de pranchas BIM](https://github.com/fgvrodovalho-eng/bim-auditoria-pranchas/tree/main) | Verifique um CSV de pranchas e localize títulos, números ou revisões ausentes, além de números repetidos. |
-| [Custo de impressão 3D](https://github.com/fgvrodovalho-eng/custo-impressao-3d/tree/main) | Use os dados do fatiador para calcular filamento, energia e extras por peça e simular um preço de venda. |
+| [Revit Automation Toolkit](https://github.com/fgvrodovalho-eng/revit-automation-toolkit) | Preview filter assignments across views on selected sheets and export a sheet audit. Two pyRevit commands awaiting in-model validation. |
+| [Electrical Circuit Solver](https://github.com/fgvrodovalho-eng/electrical-circuit-solver) | Solve AC networks, calculate Thévenin and Norton equivalents, and plot the open-circuit voltage waveform. Includes a worked 60 Hz example. |
+| [3D Printing Cost Calculator](https://github.com/fgvrodovalho-eng/3d-printing-cost-calculator) | Use slicer estimates to price a print. Compare filament, waste, electricity and machine time against a target gross margin. |
+| [Global Hack Week practice](https://github.com/fgvrodovalho-eng/mlh-global-hack-week) | Explore Git history with a Python contribution summary and a reproducible branching exercise. |
+| [BIM Quality Checker](https://github.com/fgvrodovalho-eng/bim-quality-checker) | Turn a model export into a JSON report of missing parameters, repeated identifiers and conflicting asset tags. |
+| [Animatronic Butterfly](https://github.com/fgvrodovalho-eng/animatronic-butterfly) | Inspect servo firmware, bench wiring and a parametric wing linkage for a wearable prototype in design. |
 
-Cada projeto inclui um exemplo que pode ser reproduzido com Python e sua biblioteca padrão.
+## Currently learning
 
-## Engineering portfolio
-
-I am an electrical engineering student working with electrical systems in Revit. My projects explore drawing quality checks, BIM documentation and the cost of fabricating physical parts.
+Python back-end development, Revit API workflows and open-source collaboration with Git. I also use Python to check circuit calculations and CAD to explore small mechanisms.
